@@ -27,6 +27,8 @@ I’m a Data Analyst and M.S. Applied Data Science student at Clarkson Universit
 
 ## 🌱 Currently Learning
 - Advanced machine learning techniques  
-- Analytics engineering and reproducible data workflows  
+- Analytics engineering and reproducible data workflows
+- Natual Language Processing
+- Geographic information Systems
 
 Thanks for stopping by.
